@@ -1,0 +1,125 @@
+:root {
+  --bg: #0a0a0a;
+  --bg-elevated: #121212;
+  --card: #1a1a1a;
+  --card-soft: #1f1f1f;
+  --text: #ffffff;
+  --muted: #9ca3af;
+  --muted-2: #6b7280;
+  --accent: #22c55e;
+  --accent-bright: #39ff14;
+  --accent-soft: #a2ff86;
+  --accent-blue: #38bdf8;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+  --font: "Montserrat", system-ui, sans-serif;
+  --shadow-glow: 0 0 24px rgba(34, 197, 94, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font);
+  background: #050505;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.app-shell {
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+  background: radial-gradient(
+      ellipse at top,
+      rgba(34, 197, 94, 0.08),
+      transparent 55%
+    ),
+    #050505;
+}
+
+.phone {
+  width: 100%;
+  max-width: 420px;
+  min-height: 100%;
+  background: var(--bg);
+  position: relative;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.screen-scroll {
+  padding: 16px 18px 96px;
+  min-height: 100%;
+}
+
+.brand-italic {
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.uppercase-tracked {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.row-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.icon-btn:active {
+  transform: scale(0.96);
+}
+
+.safe-pad {
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+.ai-insight .hl {
+  color: var(--accent);
+  font-weight: 700;
+}
